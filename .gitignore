@@ -1,0 +1,84 @@
+# ===========================
+# Unity.gitignore
+# Based on the official GitHub Unity template (2025)
+# Place this file in the root of your Unity project.
+# ===========================
+
+# --- Unity generated folders ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# --- Memory Captures ---
+[Mm]emoryCaptures/
+
+# --- Asset meta files ---
+# Ignore meta files only if the asset itself is ignored
+!/[Aa]ssets/**/*.meta
+
+# --- VR temporary files ---
+[Aa]ssets/SteamVR/Source/SteamVR_Input/SteamVR_Input_ActionSet_temporary.json
+[Aa]ssets/SteamVR/Source/SteamVR_Input/SteamVR_Input_ActionSet_temporary.json.meta
+
+# --- Visual Studio / JetBrains Rider ---
+.vs/
+.idea/
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.sln.docstates
+
+# --- C# project / solution files ---
+*.csproj
+*.unityproj
+.ncrunch
+*_DotNetCore.csproj
+
+# --- Unity Asset Store tools ---
+[Aa]ssets/AssetStoreTools*
+
+# --- Build results ---
+*.apk
+*.aab
+*.app
+*.exe
+*.ipa
+*.xap
+
+# Corresponding meta files
+*.apk.meta
+*.aab.meta
+*.app.meta
+*.exe.meta
+*.ipa.meta
+*.xap.meta
+
+# --- Crash dumps ---
+*.mdmp
+*.dmp
+
+# --- OS generated files ---
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+# Linux
+*~
+
+# --- Package Manager cache ---
+/[Pp]ackages/com.unity.package-manager/
+
+# --- Addressables ---
+/[Aa]ssets/AddressableAssetsData/*/bin/
